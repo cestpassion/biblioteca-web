@@ -1,0 +1,18 @@
+# Backend (Maven)
+backend/target/
+
+# Frontend (Node/React)
+frontend/node_modules/
+frontend/build/
+frontend/coverage/
+
+# IDEs e sistema
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Variáveis de ambiente / segredos
+.env
+.env.*
