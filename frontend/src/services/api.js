@@ -16,4 +16,14 @@ export const autorService = {
   deletar: (id) => api.delete(`/autores/${id}`),
 };
 
+export const livroService = {
+  listar: () => api.get('/livros').then(dados),
+  listarPorAutor: (autorId) => api.get(`/livros/autor/${autorId}`).then(dados),
+  buscar: (id) => api.get(`/livros/${id}`).then(dados),
+  // Para vincular ao autor, o JSON leva só o id: "autor": {"id": 1}
+  criar: (livro) => api.post('/livros', livro).then(dados),
+  atualizar: (id, livro) => api.put(`/livros/${id}`, livro).then(dados),
+  deletar: (id) => api.delete(`/livros/${id}`),
+};
+
 export default api;
