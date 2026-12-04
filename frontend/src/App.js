@@ -1,6 +1,8 @@
 import { Navigate, NavLink, Route, Routes } from 'react-router-dom';
 import AutorList from './components/AutorList';
 import AutorForm from './components/AutorForm';
+import LivroList from './components/LivroList';
+import LivroForm from './components/LivroForm';
 import './App.css';
 
 export default function App() {
@@ -18,10 +20,13 @@ export default function App() {
 
       <main className="conteudo">
         <Routes>
-          <Route path="/" element={<Navigate to="/autores" replace />} />
+          <Route path="/" element={<Navigate to="/livros" replace />} />
           <Route path="/autores" element={<AutorList />} />
           <Route path="/autores/novo" element={<AutorForm />} />
           <Route path="/autores/editar/:id" element={<AutorForm />} />
+          <Route path="/livros" element={<LivroList />} />
+          <Route path="/livros/novo" element={<LivroForm />} />
+          <Route path="/livros/editar/:id" element={<LivroForm />} />
           <Route path="*" element={<p className="vazio">Página não encontrada.</p>} />
         </Routes>
       </main>
